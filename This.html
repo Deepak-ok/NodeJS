@@ -1,0 +1,21 @@
+<script>
+    class student{
+        name="raj"
+        constructor(name,age){
+            this.name=name;
+            this.age=age;
+            console.log("constructor function")
+        }
+        hello(){
+            console.log("hello"+this.name+"your age is"+this.age)
+        }
+
+        static itm(){
+            console.log("static fun")
+        }
+    }
+
+    let a= new student("ram raj",34);
+    a.hello();
+    student.itm();
+</script>
